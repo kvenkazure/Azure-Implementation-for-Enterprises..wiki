@@ -1,0 +1,1 @@
+Section 1: Introduction to Azure enterprise features and Management groups (25 minutes - instructor lecture)
